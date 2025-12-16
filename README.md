@@ -1,7 +1,5 @@
 # TP Autorisation & Authentification
 
-Mini projet Express qui reprend pas a pas les consignes du TP :
-
 - `GET /hello` renvoie `<h1>Hello</h1>`.
 - `GET /restricted1` renvoie `403` sans token valide puis `{ "message": "topsecret" }` si autorise.
 - `GET /restricted2` renvoie `403` sans token valide puis `<h1>Admin space</h1>` si autorise.
